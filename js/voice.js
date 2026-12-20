@@ -225,7 +225,6 @@ document.addEventListener('visibilitychange', async () => {
     for (const p of v.peers.values()) p.audio?.play().catch(() => {});
   } catch { v.error = 'voice_mic_failed'; changed(); }
 });
-window.addEventListener('pagehide', () => leave());
 
 export const VOICE_ERR = {
   voice_offline: 'الاتصال بالغرفة ما اكتمل. تأكد من الإنترنت وجرّب بعد ثواني.',
